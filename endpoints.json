@@ -115,7 +115,7 @@
     "homepage": "https://deepinfra.com",
     "dead_weeks": 0,
     "pricing_dead_weeks": 0,
-    "pricing_http": null
+    "pricing_http": 200
   },
   {
     "provider": "Fireworks AI",
@@ -146,7 +146,7 @@
     "homepage": "https://fireworks.ai",
     "dead_weeks": 0,
     "pricing_dead_weeks": 0,
-    "pricing_http": null
+    "pricing_http": 200
   },
   {
     "provider": "Novita AI",
@@ -183,7 +183,7 @@
     "homepage": "https://novita.ai",
     "dead_weeks": 0,
     "pricing_dead_weeks": 0,
-    "pricing_http": null
+    "pricing_http": 200
   },
   {
     "provider": "OpenRouter",
@@ -266,7 +266,7 @@
     "homepage": "https://siliconflow.com",
     "dead_weeks": 0,
     "pricing_dead_weeks": 0,
-    "pricing_http": null
+    "pricing_http": 200
   },
   {
     "provider": "Together AI",

@@ -22,7 +22,10 @@
         "id": "deepseek-v4.1-flash",
         "in": 0.1875,
         "out": 0.75,
-        "ctx": 1048576
+        "ctx": 1048576,
+        "p50_latency_ms": 3445,
+        "p50_ttft_ms": 2095,
+        "latency_note": "p50 over 598 requests, measured fikra-flash on 2026-09-28; a route measurement, not a per-provider probe"
       },
       {
         "id": "deepseek-v4.1-flash-1017",
@@ -74,8 +77,12 @@
         "ctx": 1048576
       }
     ],
-    "last_checked_at": "2026-11-23",
-    "reachable": "open"
+    "last_checked_at": "2026-11-30",
+    "reachable": "open",
+    "homepage": "https://fikraapi.co.ke",
+    "dead_weeks": 0,
+    "pricing_dead_weeks": 0,
+    "pricing_http": 200
   },
   {
     "provider": "DeepInfra",
@@ -85,15 +92,15 @@
     "billing": "per-token USD, card; promos on some lanes",
     "pricing_url": "https://deepinfra.com/models",
     "verified": "2026-10-20",
-    "last_checked_at": "2026-11-23",
+    "last_checked_at": "2026-11-30",
     "models": [
       {
         "id": "deepseek-ai/DeepSeek-V4.1-Flash",
-        "in": 0.14,
-        "out": 0.42,
+        "in": 0.2,
+        "out": 0.6,
         "ctx": 1048576,
         "cached_in": 0.004,
-        "note": "30% promo on list $0.20/$0.60"
+        "note": "standard list; a promo badge has advertised up to 30% off"
       },
       {
         "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
@@ -104,7 +111,11 @@
         "note": "promo $0.098/$0.294 seen on model page 2026-10-20"
       }
     ],
-    "reachable": "auth-gated"
+    "reachable": "auth-gated",
+    "homepage": "https://deepinfra.com",
+    "dead_weeks": 0,
+    "pricing_dead_weeks": 0,
+    "pricing_http": null
   },
   {
     "provider": "Fireworks AI",
@@ -114,7 +125,7 @@
     "billing": "per-token USD, card",
     "pricing_url": "https://docs.fireworks.ai/serverless/pricing",
     "verified": "2026-10-20",
-    "last_checked_at": "2026-11-23",
+    "last_checked_at": "2026-11-30",
     "models": [
       {
         "id": "accounts/fireworks/models/deepseek-v4p1-flash",
@@ -131,7 +142,11 @@
         "cached_in": 0.006
       }
     ],
-    "reachable": "auth-gated"
+    "reachable": "auth-gated",
+    "homepage": "https://fireworks.ai",
+    "dead_weeks": 0,
+    "pricing_dead_weeks": 0,
+    "pricing_http": null
   },
   {
     "provider": "Novita AI",
@@ -141,7 +156,7 @@
     "billing": "per-token USD, card",
     "pricing_url": "https://novita.ai/models/llm",
     "verified": "2026-10-20",
-    "last_checked_at": "2026-11-23",
+    "last_checked_at": "2026-11-30",
     "models": [
       {
         "id": "DeepSeek V4.1 Flash (console listing id pending)",
@@ -164,7 +179,11 @@
         "ctx": 1048576
       }
     ],
-    "reachable": "open"
+    "reachable": "open",
+    "homepage": "https://novita.ai",
+    "dead_weeks": 0,
+    "pricing_dead_weeks": 0,
+    "pricing_http": null
   },
   {
     "provider": "OpenRouter",
@@ -174,7 +193,7 @@
     "billing": "per-token USD, credits; some free lanes",
     "pricing_url": "https://openrouter.ai/api/v1/models",
     "verified": "2026-10-20",
-    "last_checked_at": "2026-11-23",
+    "last_checked_at": "2026-11-30",
     "models": [
       {
         "id": "deepseek/deepseek-v4.1-flash",
@@ -207,7 +226,11 @@
         "ctx": 1048576
       }
     ],
-    "reachable": "open"
+    "reachable": "open",
+    "homepage": "https://openrouter.ai",
+    "dead_weeks": 0,
+    "pricing_dead_weeks": 0,
+    "pricing_http": 200
   },
   {
     "provider": "SiliconFlow",
@@ -217,7 +240,7 @@
     "billing": "per-token USD, card",
     "pricing_url": "https://siliconflow.com/models/deepseek-v4-1-flash",
     "verified": "2026-10-20",
-    "last_checked_at": "2026-11-23",
+    "last_checked_at": "2026-11-30",
     "models": [
       {
         "id": "deepseek-ai/DeepSeek-V4.1-Flash",
@@ -239,7 +262,11 @@
         "ctx": 1049000
       }
     ],
-    "reachable": "auth-gated"
+    "reachable": "auth-gated",
+    "homepage": "https://siliconflow.com",
+    "dead_weeks": 0,
+    "pricing_dead_weeks": 0,
+    "pricing_http": null
   },
   {
     "provider": "Together AI",
@@ -249,7 +276,7 @@
     "billing": "per-token USD, card",
     "pricing_url": "https://www.together.ai/models/deepseek-v4-1-flash",
     "verified": "2026-10-20",
-    "last_checked_at": "2026-11-23",
+    "last_checked_at": "2026-11-30",
     "models": [
       {
         "id": "deepseek-ai/DeepSeek-V4.1-Flash",
@@ -272,6 +299,10 @@
         "ctx": 1000000
       }
     ],
-    "reachable": "auth-gated"
+    "reachable": "auth-gated",
+    "homepage": "https://together.ai",
+    "dead_weeks": 0,
+    "pricing_dead_weeks": 0,
+    "pricing_http": 200
   }
 ]

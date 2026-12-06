@@ -149,6 +149,58 @@
     "pricing_http": 200
   },
   {
+    "provider": "MartLLM",
+    "host": "api.martllm.com",
+    "base_path": "/v1",
+    "region": "global",
+    "billing": "per-token USD, marketplace: no fixed rate, each call billed what the provider offer that served it charged (rates shown = cheapest offer on the model page on the Verified date); prepaid from $5, card or PayPal",
+    "payments": [
+      "card",
+      "PayPal"
+    ],
+    "pricing_url": "https://martllm.com/llm-api-pricing",
+    "verified": "2026-12-06",
+    "models": [
+      {
+        "id": "deepseek/deepseek-v4.1-flash",
+        "in": 0.0107,
+        "out": 0.0441,
+        "ctx": 1048576
+      },
+      {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "in": 0.0225,
+        "out": 0.1065,
+        "ctx": 1048576
+      },
+      {
+        "id": "deepseek/deepseek-v4-flash-0731",
+        "in": 0.106,
+        "out": 0.212,
+        "ctx": 1048576
+      },
+      {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "in": 0.2367,
+        "out": 0.7128,
+        "ctx": 1048576
+      },
+      {
+        "id": "z-ai/glm-5.3-flash",
+        "in": 0.0054,
+        "out": 0.0193,
+        "ctx": 1048576
+      },
+      {
+        "id": "moonshotai/kimi-k3",
+        "in": 0.1098,
+        "out": 0.5488,
+        "ctx": 1000000
+      }
+    ],
+    "homepage": "https://martllm.com"
+  },
+  {
     "provider": "Novita AI",
     "host": "api.novita.ai",
     "base_path": "/openai",
